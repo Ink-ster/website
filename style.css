@@ -1,0 +1,20 @@
+img.covers {
+    width: 300px;
+    border-style: outset;
+}
+p.covers {
+    text-decoration: calc();
+}
+.foreground {
+    margin-left: auto;
+    margin-right: auto;
+    align-self: center;
+    text-align: center;
+    max-width: 800px;
+    height: 2000px;
+    background-color: beige;
+}
+body {
+    background-color: burlywood;
+    margin: 0px;
+}
